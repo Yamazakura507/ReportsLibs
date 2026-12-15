@@ -1,0 +1,54 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <RootNamespace>IKP.Client.FastReport</RootNamespace>
+    <NoWarn>$(NoWarn);NU1701</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Коммерческий набор FastReport (копия из D:\Users\danii\Downloads\Libs\FR) -->
+    <Reference Include="FastReport">
+      <HintPath>lib\FastReport.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="FastReport.Bars">
+      <HintPath>lib\FastReport.Bars.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="FastReport.Editor">
+      <HintPath>lib\FastReport.Editor.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="FastReport.Compat">
+      <HintPath>lib\FastReport.Compat.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="FastReport.DataVisualization">
+      <HintPath>lib\FastReport.DataVisualization.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="FastReport.Data.Postgres">
+      <HintPath>lib\FastReport.Data.Postgres.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="FastReport.VSDesign">
+      <HintPath>lib\FastReport.VSDesign.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="FastColoredTextBox">
+      <HintPath>lib\FastColoredTextBox.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="SocialExplorer.FastDBF">
+      <HintPath>lib\SocialExplorer.FastDBF.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <None Include="lib\FastReport.xml" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

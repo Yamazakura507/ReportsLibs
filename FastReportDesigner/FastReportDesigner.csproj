@@ -1,0 +1,47 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>FastReportDesigner</AssemblyName>
+    <RootNamespace>IKP.Client.FastReport.DesignerHost</RootNamespace>
+    <NoWarn>$(NoWarn);NU1701</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FastReportClientLib\FastReportClientLib.csproj" />
+    <ProjectReference Include="..\ReportsClientLib\ReportsClientLib.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Коммерческий набор FastReport (копия из D:\Users\danii\Downloads\Libs\FR) -->
+    <Reference Include="FastReport">
+      <HintPath>..\FastReportClientLib\lib\FastReport.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="FastReport.Bars">
+      <HintPath>..\FastReportClientLib\lib\FastReport.Bars.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="FastReport.Editor">
+      <HintPath>..\FastReportClientLib\lib\FastReport.Editor.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="FastReport.Compat">
+      <HintPath>..\FastReportClientLib\lib\FastReport.Compat.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="FastReport.DataVisualization">
+      <HintPath>..\FastReportClientLib\lib\FastReport.DataVisualization.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="FastColoredTextBox">
+      <HintPath>..\FastReportClientLib\lib\FastColoredTextBox.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>
